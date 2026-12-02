@@ -19131,5 +19131,208 @@
       }
     ],
     "present": null
+  },
+  "https://www.bgky.org/files/4rGEQPuj.pdf": {
+    "minutesUrl": "https://www.bgky.org/files/RzyqUXix.pdf",
+    "votes": {
+      "MO-2026-253": {
+        "id": "MO-2026-253",
+        "motion": "Parrigin",
+        "second": "Beasley-Brown",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "MO-2026-254": {
+        "id": "MO-2026-254",
+        "motion": "Parrigin",
+        "second": "Beasley-Brown",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "MO-2026-255": {
+        "id": "MO-2026-255",
+        "motion": "Hill",
+        "second": "Beasley-Brown",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "MO-2026-256": {
+        "id": "MO-2026-256",
+        "motion": "Bailey",
+        "second": "Hill",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "MO-2026-257": {
+        "id": "MO-2026-257",
+        "motion": null,
+        "second": null,
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "MO-2026-258": {
+        "id": "MO-2026-258",
+        "motion": "Parrigin",
+        "second": "Bailey",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "MO-2026-259": {
+        "id": "MO-2026-259",
+        "motion": "Parrigin",
+        "second": "Hill",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "MO-2026-260": {
+        "id": "MO-2026-260",
+        "motion": "Beasley-Brown",
+        "second": "Hill",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "MO-2026-261": {
+        "id": "MO-2026-261",
+        "motion": "Hill",
+        "second": "Parrigin",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "ORD-2026-20": {
+        "id": "ORD-2026-20",
+        "motion": "Parrigin",
+        "second": "Beasley-Brown",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      }
+    },
+    "procedural": [
+      {
+        "description": "Motion to convene in closed session pursuant to KRS 61.810 (1) (b) and (c)",
+        "motion": "Hill",
+        "second": "Bailey",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      {
+        "description": "Motion to approve said minutes",
+        "motion": "Hill",
+        "second": "Bailey",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": null
+      },
+      {
+        "description": "Motion to become a Certified Kentucky Music Friendly Community and recommended Jeff Reed to serve as the Local Music Ambassador for the newly created Governor’s Office of Music",
+        "motion": "Hill",
+        "second": "Bailey for consideration of said Municipal Order. Mayor Alcott recommended approval of the resolution supporting the City",
+        "yeas": [
+          "Parrigin",
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": null
+      }
+    ],
+    "present": null
   }
 }
