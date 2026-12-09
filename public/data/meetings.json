@@ -1,6 +1,319 @@
 {
   "meetings": [
     {
+      "url": "https://drive.google.com/file/d/1Cez8KStKbKNAQJiiHcRUXnH7wPNzxz_U/view",
+      "body": "Warren County Fiscal Court",
+      "date": "2026-12-10",
+      "time": "9:00 AM",
+      "videoUrl": null,
+      "special": false,
+      "label": "261210 Agenda December 10, 2026",
+      "firstSeen": "2026-12-09",
+      "items": [
+        {
+          "number": 1,
+          "section": null,
+          "text": "Invocation, Pastor Brandon Thompson, New Era Church.",
+          "routine": true,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 2,
+          "section": null,
+          "text": "Pledge to the flag",
+          "routine": true,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 3,
+          "section": null,
+          "text": "Roll call",
+          "routine": true,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 4,
+          "section": null,
+          "text": "Approve minutes of the fiscal court meeting on November 24, 2026.",
+          "routine": true,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 5,
+          "section": null,
+          "text": "Approve personnel changes for Warren County.",
+          "routine": true,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 6,
+          "section": null,
+          "text": "Approve work schedule for the Warren County Road Department.",
+          "routine": true,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 7,
+          "section": null,
+          "text": "Approve second and final reading of Ordinance #26-27WC Relating to the Addition of the Requirement of Knox Boxes Within Warren County.",
+          "routine": false,
+          "topics": [
+            "New ordinances"
+          ],
+          "ref": null
+        },
+        {
+          "number": 8,
+          "section": null,
+          "text": "Approve Resolution #26-18 Authorizing And Approving The Issuance Of Taxable Industrial Building Revenue Bonds, In One Or More Series and/or Denominations, In An Aggregate Combined Principal Amount Not To Exceed $125,000,000, The Proceeds Of Which Shall Be Used To Finance The Development, Acquisition, Construction, Operation, And Equipping Of An Industrial Building Facility, As Defined In Section 103.200(1)(P) Of The Kentucky Revised Statutes, To Be Leased To Beech Holdings, LLC, Its Affiliates, Successors, and/or Assigns; And Authorizing Such Other Agreements, Documents, Certificates, And Actions, Necessary Or Required, For The Issuance Of The Bonds And Financing Of The Industrial Building Facility.",
+          "routine": false,
+          "topics": [
+            "Budget & big spending"
+          ],
+          "ref": null
+        },
+        {
+          "number": 9,
+          "section": null,
+          "text": "Approve KYDOC Inspection Report dated October 21, 2026 and corrective action plan for the jail.",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 10,
+          "section": null,
+          "text": "Approve emergency determination in the amount of $6,820.25 to American Detention Services for replacement of correctional grade glass at the jail.",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 11,
+          "section": null,
+          "text": "Approve determination in the amount of $10,450 to Hobdy, Dye & Read for the purchase of a 2026 Kubota RTV for Michael Buchanon Park. (Sourcewell pricing)",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 12,
+          "section": null,
+          "text": "Make part of the record the Memorandum of Understanding between Warren County Regional Jail and Matthew 25 for education and testing. (This is at no cost to Warren County or the jail).",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 13,
+          "section": null,
+          "text": "Approve 2-year contract extension in the amount of $9000 per year with the U.S. Department of Agriculture to manage the wildlife at Basil Griffin Park.",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 14,
+          "section": null,
+          "text": "Approve determination in the amount of $12,897.98 to Boyd CAT for repair of a skid steer at Phil Moore Park. (Single source vendor)",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 15,
+          "section": null,
+          "text": "Approve determination in the amount of $6841.57 to Hobdy, Dye, & Read for replacement of an axle on the Kubota Tractor for the Road Department. (Single Source Vendor)",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 16,
+          "section": null,
+          "text": "Approve emergency determination in the amount of $11,539 to Greenwood Refrigeration for walk-in cooler replacement for the jail. (This was originally approved on 11/12/26 but revisions were made to the scope, changing the final price)",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 17,
+          "section": null,
+          "text": "Accept bid from Aramark for kitchen service and commissary for the jail and authorize Warren County Jailer to negotiate further with Aramark. (Three proposals were received. Aramark was the lowest and best bid.)",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 18,
+          "section": null,
+          "text": "Approve determination in the amount of $2,749.50 to ACES for Dillard Road Engineering Survey. (Professional Services)",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 19,
+          "section": null,
+          "text": "Approve 2-1-1 report for November 2026.",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 20,
+          "section": null,
+          "text": "Approve Fee In-Lieu of Construction (FILOC) Policy annual updates for Stormwater.",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 21,
+          "section": null,
+          "text": "Approve determination in the amount of $9,481.25 to Cellbrite for 1-year renewal of the subscription for the electronic forensic device for Drug Task Force. (Paid with asset forfeiture funds at no cost to Warren County)",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 22,
+          "section": null,
+          "text": "Approve Order #26-51 Appointing Lt. General Steven Basham to the Bowling Green ITA Board of Directors.",
+          "routine": false,
+          "topics": [
+            "Economic development"
+          ],
+          "ref": null
+        },
+        {
+          "number": 23,
+          "section": null,
+          "text": "Approve Order #26-52 Reappointing Mark Alcott and Bryan Downing to the Transportation Improvement District (TID) Board of Directors.",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 24,
+          "section": null,
+          "text": "Approve first reading of Ordinance #26-28WC Authorizing a Lighting Agreement between Warren Rural Electric Cooperative Corporation and The Reserve at Plano, Phase 2.",
+          "routine": false,
+          "topics": [
+            "Utilities & water",
+            "New ordinances"
+          ],
+          "ref": null
+        },
+        {
+          "number": 25,
+          "section": null,
+          "text": "Approve Order #26-53 Reappointing Heather Wade, Ben Mahon, and David Graham to the Code Enforcement Board of Directors.",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 26,
+          "section": null,
+          "text": "Approve Order #26-54 Declaring Surplus Equipment for Parks and Rec.",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 27,
+          "section": null,
+          "text": "Approve Order #26-55 Declaring Surplus Property (Vehicle for Facilities Maintenance Department).",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 28,
+          "section": null,
+          "text": "Approve determination in the amount of $8,171.22 to Motorola Solutions for (3) APX 900 portable radios for the road department. (Single source vendor)",
+          "routine": false,
+          "topics": [],
+          "ref": null
+        },
+        {
+          "number": 29,
+          "section": null,
+          "text": "Approve first reading of Ordinance #26-29WC Establishing Southall Boulevard, Mendenhall Way, Ansbury Court, Ansbury Lane, Glenhaven Avenue, Dunraven Drive, And Drakeland Drive, Located in South Haven Subdivision, Phase 2 As County Roads and Authorizing Maintenance Thereon & Setting Speed Limits Thereon.",
+          "routine": false,
+          "topics": [
+            "New ordinances"
+          ],
+          "ref": null
+        },
+        {
+          "number": 30,
+          "section": null,
+          "text": "Approve first reading of Ordinance #26-30WC Extending the Term of Ordinance 22- 43WC Relating to An Exclusive Franchise to Collect, Transport, and Dispose of Residential Solid Waste Within the City of Bowling Green, Kentucky.",
+          "routine": false,
+          "topics": [
+            "New ordinances"
+          ],
+          "ref": null
+        },
+        {
+          "number": 31,
+          "section": null,
+          "text": "Approve first reading of Ordinance #26-31WC Extending the Term of Ordinance 22- 44WC Relating to Non-Exclusive Franchises to Collect, Transport, and Dispose of Residential Solid Waste Within Warren County Outside the City of Bowling Green, Kentucky.",
+          "routine": false,
+          "topics": [
+            "New ordinances"
+          ],
+          "ref": null
+        },
+        {
+          "number": 32,
+          "section": null,
+          "text": "Approve first reading of Ordinance #26-32WC Extending the Term of Ordinance 22- 45WC Relating to Non-Exclusive Franchises to Collect, Transport, and Dispose of Commercial and Industrial Solid Waste Within Warren County.",
+          "routine": false,
+          "topics": [
+            "New ordinances"
+          ],
+          "ref": null
+        },
+        {
+          "number": 33,
+          "section": null,
+          "text": "Approve first reading of Ordinance #26-33WC Extending the Term of Ordinance 22- 46WC Relating to Franchises to Collect, Transport, and Resale Residential Recyclable Materials Within Warren County Kentucky.",
+          "routine": false,
+          "topics": [
+            "New ordinances"
+          ],
+          "ref": null
+        },
+        {
+          "number": 34,
+          "section": null,
+          "text": "Claims Department Heads Brett Hightower, Sheriff Lynette Yates, County Clerk Stephen Harmon, Jailer Chris Kummer, Executive Director, Parks & Recreation Josh Moore, Public Works Director Nikki Koller, Stormwater Director Holly Warren, Executive Director, Contractor’s Licensing Board Tommy Loving, Executive Director, Drug Task Force Ben Peterson, Executive Director, Planning & Zoning Demir Salvar, Facilities Director Bill Rector, Director of Public Safety Lawrence White, Solid Waste Director",
+          "routine": true,
+          "topics": [
+            "Land, zoning & annexation"
+          ],
+          "ref": null
+        },
+        {
+          "number": 35,
+          "section": null,
+          "text": "Adjourn",
+          "routine": true,
+          "topics": [],
+          "ref": null
+        }
+      ]
+    },
+    {
       "url": "https://www.bgky.org/files/upG6397g.pdf",
       "body": "Bowling Green City Commission",
       "date": "2026-12-01",
