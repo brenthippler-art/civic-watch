@@ -1,11 +1,114 @@
 {
   "meetings": [
     {
+      "url": "https://www.bgky.org/files/rpzvYRg3.pdf",
+      "body": "Bowling Green City Commission",
+      "date": "2026-12-15",
+      "time": "4:30 PM",
+      "videoUrl": null,
+      "special": false,
+      "label": "Agenda 12/15/26",
+      "firstSeen": "2026-12-11",
+      "items": [
+        {
+          "number": 1,
+          "section": "ITEMS FOR CONSIDERATION",
+          "text": "Municipal Order No. 2026 – 266 Municipal Order approving the promotion of Christina Smith to the position of Office Associate II in the Fire Department .",
+          "routine": true,
+          "topics": [],
+          "ref": "MO-2026-266"
+        },
+        {
+          "number": 2,
+          "section": "ITEMS FOR CONSIDERATION",
+          "text": "Municipal Order No. 2026 – 267 Municipal Order approving the career path advancement of John Lyons to the position of Operations Maintenance Technician III in the Public Works Department",
+          "routine": false,
+          "topics": [],
+          "ref": "MO-2026-267"
+        },
+        {
+          "number": 3,
+          "section": "ITEMS FOR CONSIDERATION",
+          "text": "Municipal Order No. 2026 – 268 Municipal Order approving the promotion of Derick Fair to the position of Fitness / Wellness Supervisor in the Parks and Recreation Department",
+          "routine": true,
+          "topics": [],
+          "ref": "MO-2026-268"
+        },
+        {
+          "number": 4,
+          "section": "ITEMS FOR CONSIDERATION",
+          "text": "Municipal Order No. 2026 – 269 Municipal Order approving the promotion of Brandon Piercey to the position of Crew Supervisor II in the Parks and Recreation Department",
+          "routine": true,
+          "topics": [],
+          "ref": "MO-2026-269"
+        },
+        {
+          "number": 5,
+          "section": "ITEMS FOR CONSIDERATION",
+          "text": "Municipal Order No. 2026 – 263 Municipal Order approving the Life Nav Collaborative Center (Postponed) Funding Agreement with Salvation Army (Agenda-December 15, 2026)",
+          "routine": false,
+          "topics": [],
+          "ref": "MO-2026-263"
+        },
+        {
+          "number": 6,
+          "section": "ITEMS FOR CONSIDERATION",
+          "text": "Municipal Order No. 2026 – 270 Municipal Order authorizing the continuation of an agreement as amended with Premise Health Employer Solutions, LLC, for administering employee on-site medical clinic services at the City Care Center through Calendar Year 2028",
+          "routine": false,
+          "topics": [],
+          "ref": "MO-2026-270"
+        },
+        {
+          "number": 7,
+          "section": "ITEMS FOR CONSIDERATION",
+          "text": "Municipal Order No. 2026 – 271 Municipal Order authorizing and accepting a proposal from Strand Associates, Inc. related to a Request for Qualifications for professional services for Jennings Creek greenway, RFQ #2027-03, in an amount not to exceed $1,500,000",
+          "routine": false,
+          "topics": [],
+          "ref": "MO-2026-271"
+        },
+        {
+          "number": 8,
+          "section": "ITEMS FOR CONSIDERATION",
+          "text": "Municipal Order No. 2026 – 272 Municipal Order approving the purchase and trade-in of golf carts for CrossWinds Golf Course in the total amount of $362,304.40 with Ladd’s Golf & Turf LLC through Sourcewell Cooperative Purchasing Contract",
+          "routine": false,
+          "topics": [],
+          "ref": "MO-2026-272"
+        },
+        {
+          "number": 9,
+          "section": "ITEMS FOR CONSIDERATION",
+          "text": "Municipal Order No. 2026 – 273 Municipal Order authorizing the submission of a grant application to the Federal Emergency Management Agency 2027 Counter-Unmanned Aircraft Systems Grant Program through the Kentucky Office of Homeland Security in the amount of $90,000 for drone detection equipment and software for the Police Department",
+          "routine": false,
+          "topics": [],
+          "ref": "MO-2026-273"
+        },
+        {
+          "number": 10,
+          "section": "ITEMS FOR CONSIDERATION",
+          "text": "Municipal Order No. 2026 – 274 Municipal Order approving the purchase of property at 385 Pascoe Boulevard owned by BG Merged Properties, LLC, and authorizing the Mayor and other authorized City officials to execute the Purchase Option Agreement, deed and all other necessary documents",
+          "routine": false,
+          "topics": [],
+          "ref": "MO-2026-274"
+        },
+        {
+          "number": 11,
+          "section": "ITEMS FOR CONSIDERATION",
+          "text": "Ordinance No. BG2026 – 21 ORDINANCE AMENDING CODE OF ORDINANCES (Second Reading – Binding) Ordinance amending Chapter 23 (Water and Sewer) of the City of Bowling Green Code of Ordinances to revise Bowling Green Municipal Utilities water and sewer rates",
+          "routine": false,
+          "topics": [
+            "Utilities & water",
+            "New ordinances"
+          ],
+          "ref": "ORD-2026-21"
+        }
+      ]
+    },
+    {
       "url": "https://drive.google.com/file/d/1Cez8KStKbKNAQJiiHcRUXnH7wPNzxz_U/view",
       "body": "Warren County Fiscal Court",
       "date": "2026-12-10",
       "time": "9:00 AM",
-      "videoUrl": null,
+      "videoUrl": "https://www.youtube.com/watch?v=x2oFGI1VXFo",
       "special": false,
       "label": "261210 Agenda December 10, 2026",
       "firstSeen": "2026-12-09",
