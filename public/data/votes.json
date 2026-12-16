@@ -20062,5 +20062,103 @@
       "Williams",
       "Gorman"
     ]
+  },
+  "https://www.bgky.org/files/upG6397g.pdf": {
+    "minutesUrl": "https://www.bgky.org/files/n9byFzWq.pdf",
+    "votes": {
+      "MO-2026-262": {
+        "id": "MO-2026-262",
+        "motion": "Hill",
+        "second": "Beasley-Brown",
+        "yeas": [
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Parrigin",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "MO-2026-264": {
+        "id": "MO-2026-264",
+        "motion": "Parrigin",
+        "second": "Bailey",
+        "yeas": [
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Parrigin",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "MO-2026-265": {
+        "id": "MO-2026-265",
+        "motion": "Hill",
+        "second": "Parrigin",
+        "yeas": [
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Parrigin",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      },
+      "ORD-2026-20": {
+        "id": "ORD-2026-20",
+        "motion": "Hill",
+        "second": "Parrigin",
+        "yeas": [
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Parrigin",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "adopted"
+      },
+      "ORD-2026-21": {
+        "id": "ORD-2026-21",
+        "motion": "Hill",
+        "second": "Parrigin",
+        "yeas": [
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Parrigin",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": "approved"
+      }
+    },
+    "procedural": [
+      {
+        "description": "Motion to approve said minutes",
+        "motion": "Parrigin",
+        "second": "Bailey",
+        "yeas": [
+          "Bailey",
+          "Beasley-Brown",
+          "Hill",
+          "Parrigin",
+          "Alcott"
+        ],
+        "nays": [],
+        "abstain": [],
+        "outcome": null
+      }
+    ],
+    "present": null
   }
 }
